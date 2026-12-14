@@ -43,6 +43,22 @@ Esta demostración web ilustra una lógica de control propuesta, no es la aplica
 <p id="gatehint">Pendiente de revisión: no remitir todavía.</p>
 </div>
 
+## Motor de actualización normativa continua
+
+Además de revisar la consistencia de cada expediente, Planning propone mantener actualizado el propio sistema de revisión. El motor vinculará cada control con la norma que lo sustenta, su artículo, fuente oficial, vigencia y versión.
+
+| Si cambia la normativa... | La plataforma deberá adaptar... |
+|---|---|
+| Requisitos habilitantes | Checklist y evidencias obligatorias |
+| Perfiles o condiciones de participación | Filtros de personal, experiencia y equipos |
+| Modalidades, cuantías o procedimientos | Reglas de aplicabilidad y rutas del expediente |
+| Plazos o certificaciones | Alertas, validaciones y responsables |
+| Documentos exigibles | Plantillas y campos de generación documental |
+
+El sistema conservará el historial de versiones y señalará expedientes potencialmente afectados, para que los responsables determinen el tratamiento aplicable. La activación de cambios requerirá revisión jurídica y pruebas; esta capacidad permanente se propone como módulo y servicio de mantenimiento, no como funcionalidad ya operativa.
+
+[Ver el ciclo de vigilancia y actualización](normativa.qmd#inteligencia-normativa-permanente)
+
 ## Madurez funcional
 
 | Funcionalidad | Estado |

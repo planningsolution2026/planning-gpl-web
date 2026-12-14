@@ -43,6 +43,14 @@ Carga preparatoria estimada
 <div class="chapter"><b>03 / LA RESPUESTA</b><strong>Control desde el origen</strong>Una ficha única conecta necesidad, costos, requisitos, documentos y responsables.</div>
 </div>
 
+## El diferencial: inteligencia normativa permanente
+
+::: {.note}
+**Una plataforma que evoluciona con la legislación.** Planning propone un servicio de revisión exhaustiva y continua del marco jurídico de la contratación pública ecuatoriana. Cada cambio aplicable será identificado, analizado y traducido en ajustes a reglas, filtros, requisitos, procedimientos, alertas y documentos. La finalidad es evitar que el GPL siga utilizando criterios o formatos desactualizados. La actualización se realizará con trazabilidad, pruebas y validación jurídica.
+:::
+
+[Conocer el ciclo de actualización normativa →](normativa.qmd#inteligencia-normativa-permanente)
+
 ## La ruta de nuestra exposición
 
 <div class="chapter-grid">

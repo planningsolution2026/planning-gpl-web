@@ -41,6 +41,40 @@ flowchart TD
 
 El diagrama es una propuesta de control, no un dictamen ni un sustituto de certificaciones.
 
+## Inteligencia normativa permanente {#inteligencia-normativa-permanente}
+
+**La plataforma no debe quedar congelada en la normativa vigente al momento de instalarla.** Se propone un componente de vigilancia y mantenimiento normativo durante toda su operación, sujeto al alcance del servicio de actualización acordado.
+
+<div class="chapter-grid">
+<div class="chapter"><b>01 / VIGILAR</b><strong>Fuentes oficiales</strong>Registro Oficial, Asamblea Nacional, SERCOP y demás autoridades competentes. Monitoreo periódico y revisión de nuevas publicaciones.</div>
+<div class="chapter"><b>02 / INTERPRETAR</b><strong>Análisis exhaustivo</strong>Comparar textos, fechas de vigencia, derogatorias, transitorias, excepciones y ámbitos de aplicación.</div>
+<div class="chapter"><b>03 / ADAPTAR</b><strong>Impacto operativo</strong>Identificar cambios en procedimientos, modalidades, requisitos, filtros de personal y equipos, plazos, certificaciones y formatos.</div>
+<div class="chapter"><b>04 / VALIDAR</b><strong>Control jurídico y técnico</strong>Revisión por responsables competentes y pruebas de casos antes de activar las reglas.</div>
+<div class="chapter"><b>05 / ACTUALIZAR</b><strong>Versiones trazables</strong>Publicar reglas y plantillas aprobadas con fuente, fecha de vigencia, versión y registro de modificaciones.</div>
+<div class="chapter"><b>06 / COMUNICAR</b><strong>Alertas y acompañamiento</strong>Notificar a usuarios afectados y orientar la revisión de expedientes en preparación o trámite.</div>
+</div>
+
+```{mermaid}
+flowchart LR
+ A[Publicación oficial] --> B[Análisis jurídico]
+ B --> C[Matriz de impacto]
+ C --> D[Reglas y formatos]
+ D --> E[Pruebas y aprobación]
+ E --> F[Activación y alertas]
+ F --> A
+```
+
+| Marco sujeto a vigilancia | Qué podría cambiar en el sistema |
+|---|---|
+| COOTAD y sus reformas | Competencias, condiciones para consultoría, certificaciones y controles territoriales |
+| LOSNCP y Reglamento General | Modalidades, umbrales, fases, requisitos, plazos y reglas de contratación |
+| Resoluciones y normativa secundaria SERCOP | Pliegos, formularios, instructivos, criterios y procedimientos |
+| Otras disposiciones vinculantes aplicables | Controles presupuestarios, responsabilidades, transparencia y gestión documental |
+
+**Ejemplo didáctico:** si una reforma exige una nueva certificación para contratar consultoría, se registra la fuente oficial y su vigencia; se identifica qué expedientes afecta; se incorpora el campo y el control correspondiente; se ajustan los borradores y el checklist; se prueban casos y, previa aprobación jurídica, se activa la nueva versión. Los expedientes anteriores conservan su historial y se revisan según el régimen transitorio aplicable; no se modifican retroactivamente de forma indiscriminada.
+
+La vigilancia no equivale a una garantía automática de cumplimiento ni reemplaza el criterio jurídico institucional. La cobertura, periodicidad, tiempos de respuesta y responsabilidades se establecerán en el acuerdo de mantenimiento. Este componente es una ampliación propuesta de la beta actual.
+
 ## Otras oportunidades de adaptación
 
 | Disposición | Implicación | Evolución propuesta |

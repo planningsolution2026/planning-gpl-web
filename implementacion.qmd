@@ -29,6 +29,20 @@ La ficha de levantamiento solicita dos expedientes anonimizados, formatos vigent
 
 Antes de operar con expedientes reales: HTTPS, MFA, permisos por rol, aislamiento de conversores, antivirus, bitácoras, respaldo cifrado y restauración probada. La revisión preliminar no constituye auditoría. El piloto del TDR no incluye instalación en infraestructura GPL, integración SOCE, alojamiento externo, licencias recurrentes ni puesta en producción.
 
+## Continuidad después del piloto: mantenimiento normativo
+
+El valor de la solución depende de su capacidad de adaptación. Se propone acordar un servicio continuo de vigilancia de fuentes oficiales, análisis de reformas, ajustes a reglas y documentos, pruebas, aprobación, registro de versiones y comunicación de cambios. El piloto validará el mecanismo; la operación posterior y sus condiciones deberán acordarse expresamente.
+
+| Indicador de mantenimiento | Medición propuesta |
+|---|---|
+| Cobertura de vigilancia | Fuentes revisadas / fuentes acordadas |
+| Tiempo de análisis | Días desde detección hasta evaluación de impacto |
+| Tiempo de actualización | Días desde aprobación hasta activación |
+| Trazabilidad | Reglas vigentes con fuente y versión / total de reglas |
+| Calidad de cambios | Pruebas satisfactorias / pruebas ejecutadas |
+
+Los tiempos objetivo se definirán con la contraparte según criticidad y vigencia de cada reforma.
+
 ## Decisión solicitada
 
 Designar contraparte, aprobar el levantamiento de alcance y definir criterios de aceptación. La eventual contratación debe seguir el objeto completo, clasificación y modalidad legal aplicable; no se propone dividir prestaciones ni predeterminar proveedor.
