@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "PLANNING / GPL"
+  navbar:
+    background: "#10263d"
+    left:
+      - {href: index.qmd, text: Inicio}
+      - {href: diagnostico.qmd, text: Diagnóstico}
+      - {href: normativa.qmd, text: Normativa}
+      - {href: plataforma.qmd, text: Solución}
+      - {href: entregables.qmd, text: Entregables}
+      - {href: impacto.qmd, text: Impacto}
+      - {href: implementacion.qmd, text: Piloto}
+  page-footer: "Planning & Solution · Propuesta técnica independiente · Diciembre 2026"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    include-after-body: simulator.html
+execute:
+  echo: false
+  warning: false

@@ -1,0 +1,49 @@
+---
+title: "01 / El problema"
+---
+## Un universo amplio, un foco concreto
+
+217 registros recopilados al 10 de diciembre. El segmento prioritario comprende 20 expedientes de servicios no catalogados y consultorías, con USD 4,57 millones referenciales.
+
+::: {.kpis}
+::: {.kpi}
+**$22,89 M**
+
+Referencial sin catálogo
+:::
+::: {.kpi}
+**$10,21 M**
+
+Adjudicado sin catálogo
+:::
+::: {.kpi}
+**$409.809**
+
+Órdenes de catálogo
+:::
+:::
+
+## Distribución por objeto
+
+```{r}
+source('R/diagnostico.R')
+barras('objeto', 'Registros por objeto')
+```
+
+## Estado del segmento prioritario
+
+```{r}
+barras('estado', 'Expedientes por estado observado')
+```
+
+Nueve de los 18 expedientes con número de oferentes conocido registraron uno o dos participantes. La concurrencia reducida no demuestra incumplimiento.
+
+```{r}
+barras('oferentes', 'Número de oferentes / expedientes')
+```
+
+::: {.note}
+Presupuesto referencial menos adjudicado no equivale a baja ejecución presupuestaria. Se requiere conciliar PAC, POA, codificado, compromiso y devengado.
+:::
+
+Fuente: cuatro bases de trabajo del paquete GPL; indicadores agregados. [Datos abiertos SERCOP](https://datosabiertos.compraspublicas.gob.ec/).

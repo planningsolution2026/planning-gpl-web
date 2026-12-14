@@ -1,0 +1,20 @@
+grupo,indicador,valor
+objeto,Bienes,153
+objeto,Servicios,32
+objeto,Consultoría,13
+objeto,Obras,19
+estado,Adjudicado / contratado,13
+estado,Sin adjudicación publicada,3
+estado,Desierta,2
+estado,En curso,2
+oferentes,2,5
+oferentes,1,4
+oferentes,4,4
+oferentes,3,3
+oferentes,6,2
+monto,Presupuesto referencial USD (no catálogo),22891343.67
+monto,Adjudicado USD (no catálogo),10209132.65
+monto,Valor de orden de catálogo USD,409808.63
+tiempo,Horas-persona mínimo,1054
+tiempo,Horas-persona máximo,1912
+monto,Referencial segmento prioritario,4571650.4

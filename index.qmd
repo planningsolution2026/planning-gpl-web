@@ -1,0 +1,54 @@
+---
+title: "Contratación pública | GPL"
+---
+::: {.hero}
+[PROPUESTA EJECUTIVA / DICIEMBRE 2026]{.eyebrow}
+
+## Contratar mejor. Ejecutar mejor.
+
+Transformar la fase preparatoria de la contratación pública del Gobierno Provincial de Loja mediante evidencia, inteligencia normativa y control preventivo.
+
+[Explorar el diagnóstico](diagnostico.qmd){.cta}
+:::
+
+::: {.kpis}
+::: {.kpi}
+**217**
+
+Registros analizados
+:::
+::: {.kpi}
+**$22,89 M**
+
+Referencial sin catálogo
+:::
+::: {.kpi}
+**20**
+
+Expedientes prioritarios
+:::
+::: {.kpi}
+**1.054–1.912**
+
+Horas-persona estimadas
+:::
+:::
+
+## De la evidencia a la acción
+
+El desafío no termina con publicar un proceso. Empieza con una necesidad justificada, capacidades verificadas, requisitos proporcionales y documentos coherentes.
+
+<div class="chapter-grid">
+<a class="chapter" href="diagnostico.html"><b>01 / EVIDENCIA</b><strong>El problema</strong>Datos y riesgos de contratación.</a>
+<a class="chapter" href="normativa.html"><b>02 / CUMPLIMIENTO</b><strong>Nuevo COOTAD</strong>Exigencias y controles.</a>
+<a class="chapter" href="plataforma.html"><b>03 / TECNOLOGÍA</b><strong>La solución</strong>Motor normativo y filtros.</a>
+<a class="chapter" href="entregables.html"><b>04 / RESULTADOS</b><strong>Entregables</strong>Documentos y trazabilidad.</a>
+<a class="chapter" href="impacto.html"><b>05 / GESTIÓN</b><strong>Impacto</strong>Escenarios y medición.</a>
+<a class="chapter" href="implementacion.html"><b>06 / ACCIÓN</b><strong>Piloto</strong>Validación y transferencia.</a>
+</div>
+
+::: {.note}
+**Decisión solicitada:** autorizar el levantamiento de alcance y evaluación técnica de un piloto con Compras, Jurídico, Talento Humano, Finanzas y TIC. No implica adjudicación.
+:::
+
+*Fuente: agregados de las bases de trabajo de Planning al 10 de diciembre de 2026. Las horas son estimaciones.*

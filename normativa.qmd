@@ -1,0 +1,27 @@
+---
+title: "02 / El nuevo escenario normativo"
+---
+## Reforma publicada el 9 de diciembre de 2026
+
+Registro Oficial, tercer suplemento 425. [Fuente oficial](https://www.registroficial.gob.ec/tercer-suplemento-no-425/).
+
+| Disposición | Implicación | Control propuesto |
+|---|---|---|
+| Art. 278.2 | Consultoría especializada y justificación de capacidades internas | Filtro de personal, competencias, equipos, tecnología y certificaciones |
+| Art. 278.1 | Participación local conforme a condiciones y excepciones legales | Verificación de aplicabilidad y motivación |
+| Art. 274.1 | Seguimiento de obras inconclusas o paralizadas | Alertas |
+| Art. 363 | Administración digital | Alineación TIC |
+| Art. 129 | Competencia vial y coordinación | Verificar competencia |
+| Transitoria séptima | Adecuación de pliegos y SOCE | Actualización versionada |
+
+## Puerta de decisión para consultoría
+
+1. ¿Es una necesidad especializada y no una actividad ordinaria o permanente?
+2. ¿Puede atenderse con personal permanente competente? ¿Existe certificación?
+3. ¿Existen equipos y tecnología adecuados? ¿Hay respaldo técnico?
+4. ¿Se justifican alternativas, alcance, necesidad y mejor valor por dinero?
+5. ¿Están completos los respaldos? Si no, devolver a revisión.
+
+Jurídico debe validar vigencia y transición de cada regla. La contratación de Planning, si se clasifica como consultoría, también está sujeta a estas condiciones.
+
+[LOSNCP](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2025/10/LOSNCP-RO-140-07-X-2025-1.pdf). Verificar actualizaciones antes de uso real.

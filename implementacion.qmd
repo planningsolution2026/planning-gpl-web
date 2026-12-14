@@ -1,0 +1,20 @@
+---
+title: "06 / Implementación y decisión"
+---
+## Piloto de 30 días, sujeto a alcance acordado
+
+| Hito | Producto | Aceptación |
+|---|---|---|
+| Inicio | Levantamiento, formatos, línea base, dos casos anonimizados | Alcance acordado |
+| Intermedio | Prototipo y pruebas comparativas | Coherencia y alertas |
+| Día 30 | Ajustes, código, manual, capacitación y transferencia | Reproducción por contraparte |
+
+## Seguridad antes de operación real
+
+La evaluación preliminar no es una auditoría. Exige HTTPS, cuentas individuales, MFA, permisos por expediente, aislamiento de conversores, antivirus, bitácora, conciliación de importes, copias cifradas y restauración probada. TIC valida antes del uso real.
+
+## Decisión solicitada
+
+Designar responsables y facilitar dos expedientes anonimizados, formatos vigentes, datos PAC/financieros y ficha TIC. Acordar alcance y aceptación antes de una eventual contratación por la vía legal aplicable.
+
+> No proponemos digitalizar la burocracia. Proponemos transformar la contratación pública en una capacidad estratégica para ejecutar el desarrollo provincial.

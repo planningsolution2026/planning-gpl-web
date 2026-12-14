@@ -1,0 +1,32 @@
+---
+title: "03 / Plataforma Planning"
+---
+## Un expediente, una fuente de información
+
+La beta del 13 de diciembre guía la preparación de consultorías con R y Shiny. No sustituye al SOCE ni evalúa oficialmente ofertas.
+
+```{mermaid}
+flowchart TD
+ A[Necesidad y objeto] --> B[Capacidades internas y evidencia]
+ B --> C[CPC y alcance]
+ C --> D[Personal, equipos, costos y dedicación]
+ D --> E[Coherencia documental]
+ E --> F[Informe, presupuesto y TDR]
+ F --> G[Revisión institucional]
+```
+
+| Funcionalidad | Estado |
+|---|---|
+| Entrevista guiada, tres casos de consultoría | Beta |
+| Estudio de costos por cantidad, dedicación, tarifa y fuente | Beta; conciliación manual |
+| Descarga Word, Markdown y CSV | Beta; Word requiere Pandoc |
+| Alertas de respaldos, CPC, PAC, certificaciones | Beta registra pendientes |
+| Motor versionado COOTAD, bloqueo y certificaciones internas | Ampliación propuesta |
+| Matriz de requisitos de personal y equipos, equivalencias y proporcionalidad | Propuesta; no calificación automática |
+| Permisos, trazabilidad y seguimiento contractual | Sujeto a alcance |
+
+## Demostración local: fiscalización vial
+
+Elegir fiscalización de vía en la beta interna. Introducir un objeto ficticio, alcance y cronograma. Completar capacidad institucional, productos, CPC, personal, equipo y costos con fuentes simuladas explícitas. Corregir una inconsistencia y descargar las tres salidas. Mostrar pendientes de certificación y revisión humana.
+
+La aplicación operativa no se publica en este sitio.

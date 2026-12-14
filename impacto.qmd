@@ -1,0 +1,27 @@
+---
+title: "05 / Impacto institucional"
+---
+## La cadena de riesgo
+
+Expediente incompleto → devoluciones → demora de publicación → menor ventana de contratación y ejecución → riesgo de no devengar oportunamente. Los desiertos también pueden responder a condiciones de mercado y factores externos.
+
+## Simulador de capacidad liberada
+
+::: {.panel}
+```{=html}
+<label for="reduccion">Reducción hipotética del tiempo: <strong id="pct">30%</strong></label><input id="reduccion" type="range" min="0" max="60" step="5" value="30"><p>Horas-persona potencialmente liberadas</p><output id="horas" class="sim-value">316–574 h</output><div class="track"><div class="fill" id="simbar" style="width:30%"></div></div>
+```
+
+Escenario ilustrativo, no ahorro comprobado.
+:::
+
+| Indicador | Fórmula | Fuente |
+|---|---|---|
+| Tiempo activo preparatorio | Horas por expediente | Bitácora |
+| Devoluciones | Devueltos / revisados | Compras |
+| Completitud | Controles con evidencia / aplicables | Checklist |
+| Desiertos | Desiertos / concluidos comparables | SOCE |
+| Ejecución presupuestaria | Devengado / codificado | Finanzas |
+| Desviación PAC | Días entre fecha prevista y efectiva | PAC y SOCE |
+
+Cruzar código de proceso, proyecto POA, partida, PAC, fechas, certificación, compromiso, devengado y causa de demora. Los datos actuales no acreditan una tasa de ejecución ni un efecto causal.

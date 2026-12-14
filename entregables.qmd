@@ -1,0 +1,18 @@
+---
+title: "04 / Entregables"
+---
+## Tres salidas principales de la beta
+
+| Documento | Qué resuelve | Validación |
+|---|---|---|
+| Informe de determinación de necesidad | Objeto, alternativas, brecha institucional, beneficio y evidencia | Requirente y unidades técnicas |
+| Estudio de costos y presupuesto referencial | Rubros, dedicación, fuentes y totales | Requirente y Finanzas |
+| Términos de referencia | Productos, metodología, plazo, perfiles, equipos y pagos | Requirente, Compras y Jurídico |
+
+## Expediente complementario
+
+Guía MVP, validaciones, checklist GPL, entrevista, memorando, aviso, datos para proyecto de orden, comparación de proformas, matriz de recepción e índice de remisión. Plantillas demostrativas, no documentos oficiales emitidos. El aviso y orden corresponden a ínfima cuando proceda.
+
+## Criterios de aceptación
+
+Una fuente común para los documentos; trazabilidad; alerta de faltantes críticos; exportación editable; conciliación de totales; manual y reproducción por TIC. Las certificaciones y autorizaciones pertenecen al GPL.
