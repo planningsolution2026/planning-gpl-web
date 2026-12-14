@@ -43,6 +43,17 @@ Esta demostración web ilustra una lógica de control propuesta, no es la aplica
 <p id="gatehint">Pendiente de revisión: no remitir todavía.</p>
 </div>
 
+## Vista de arquitectura funcional
+
+
+
+<div class="dash-grid">
+<section class="dash-panel"><div class="dash-label">DISEÑO DE PRODUCTO</div><h3>Cadena de transformación</h3><div class="visual-flow"><div><small>01</small><b>Ficha única</b></div><div><small>02</small><b>Motor normativo</b></div><div><small>03</small><b>Filtros técnicos</b></div><div><small>04</small><b>Validación cruzada</b></div><div><small>05</small><b>Documentos</b></div></div></section>
+<section class="dash-panel"><div class="dash-label">ESTADO DECLARADO</div><h3>Madurez de la solución</h3><div class="status-list"><div><span class="status-dot teal"></span><b>Entrevista y costeo</b><small>Beta</small></div><div><span class="status-dot teal"></span><b>Exportación documental</b><small>Beta</small></div><div><span class="status-dot amber"></span><b>Motor normativo continuo</b><small>Propuesta</small></div><div><span class="status-dot amber"></span><b>Filtros avanzados</b><small>Propuesta</small></div><div><span class="status-dot gray"></span><b>Auditoría y permisos</b><small>Sujeto a alcance</small></div></div></section>
+</div>
+
+
+
 ## Motor de actualización normativa continua
 
 Además de revisar la consistencia de cada expediente, Planning propone mantener actualizado el propio sistema de revisión. El motor vinculará cada control con la norma que lo sustenta, su artículo, fuente oficial, vigencia y versión.

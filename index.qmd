@@ -35,6 +35,22 @@ Carga preparatoria estimada
 :::
 :::
 
+## Panorama ejecutivo
+
+
+
+<div class="dash-grid">
+<section class="dash-panel"><div class="dash-label">REGISTROS · MAR–DIC 2026</div><h3>Actividad mensual</h3><div class="dash-chart" data-chart="monthly"></div></section>
+<section class="dash-panel"><div class="dash-label">217 REGISTROS</div><h3>Composición de contratación</h3><div class="dash-chart" data-chart="object"></div></section>
+<section class="dash-panel"><div class="dash-label">20 EXPEDIENTES</div><h3>Estado de expedientes prioritarios</h3><div class="dash-chart" data-chart="status"></div></section>
+<section class="dash-panel"><div class="dash-label">18 EXPEDIENTES CON DATO</div><h3>Concurrencia de oferentes</h3><div class="dash-chart" data-chart="bidders"></div></section>
+</div>
+
+
+<div class="insight-strip"><div><strong>58,1%</strong> de registros en julio y agosto</div><div><strong>50%</strong> con uno o dos oferentes conocidos</div><div><strong>9,2%</strong> del universo corresponde al foco inicial de 20 expedientes</div></div>
+
+Los gráficos son datos agregados del corte disponible, no indicadores de ejecución presupuestaria.
+
 ## ¿Por qué actuar ahora?
 
 <div class="chapter-grid">

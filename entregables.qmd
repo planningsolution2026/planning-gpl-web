@@ -33,6 +33,17 @@ Si un producto exige trabajo de campo, debe reflejarse en la metodología, el eq
 
 No es precio de mercado ni presupuesto oficial. Faltan rubros indirectos y otros costos aplicables, según el objeto y sus respaldos.
 
+## Dashboard de consistencia documental
+
+
+
+<div class="dash-grid">
+<section class="dash-panel"><div class="dash-label">USD 7.000 · EJEMPLO FICTICIO</div><h3>Composición del costo ilustrativo</h3><div class="dash-chart" data-chart="cost"></div></section>
+<section class="dash-panel"><div class="dash-label">ARQUITECTURA DOCUMENTAL</div><h3>Una fuente, tres salidas</h3><div class="doc-map"><div class="doc-source">Ficha única del expediente</div><div class="doc-branch"></div><div class="doc-leaves"><div>Informe de necesidad</div><div>Estudio de costos</div><div>Términos de referencia</div></div></div><p class="dash-foot">Los documentos comparten objeto, productos, plazo y recursos.</p></section>
+</div>
+
+
+
 ## Evidencias complementarias
 
 Checklist GPL, memorando de remisión, matrices de validación, comparación de proformas, recepción e índice del expediente. Aviso y proyecto de orden solo cuando corresponda a ínfima cuantía. Las plantillas no constituyen actos administrativos.

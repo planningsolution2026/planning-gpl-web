@@ -75,6 +75,17 @@ flowchart LR
 
 La vigilancia no equivale a una garantía automática de cumplimiento ni reemplaza el criterio jurídico institucional. La cobertura, periodicidad, tiempos de respuesta y responsabilidades se establecerán en el acuerdo de mantenimiento. Este componente es una ampliación propuesta de la beta actual.
 
+## Tablero de vigilancia normativa
+
+
+
+<div class="dash-grid">
+<section class="dash-panel"><div class="dash-label">DISEÑO PROPUESTO</div><h3>Ciclo permanente de actualización</h3><div class="cycle-ring"><div class="cycle-core"><b>Normativa</b><small>Vigilancia continua</small></div><div class="cycle-node n0"><small>01</small><b>Vigilar</b></div><div class="cycle-node n1"><small>02</small><b>Analizar</b></div><div class="cycle-node n2"><small>03</small><b>Adaptar</b></div><div class="cycle-node n3"><small>04</small><b>Validar</b></div><div class="cycle-node n4"><small>05</small><b>Actualizar</b></div><div class="cycle-node n5"><small>06</small><b>Comunicar</b></div></div></section>
+<section class="dash-panel"><div class="dash-label">MATRIZ DIDÁCTICA</div><h3>Impacto de una reforma</h3><div class="status-list"><div><span class="status-dot amber"></span><b>Requisitos</b><small>Checklist y evidencias</small></div><div><span class="status-dot amber"></span><b>Personal y equipos</b><small>Filtros técnicos</small></div><div><span class="status-dot amber"></span><b>Procedimientos</b><small>Rutas y plazos</small></div><div><span class="status-dot amber"></span><b>Documentos</b><small>Plantillas y campos</small></div><div><span class="status-dot amber"></span><b>Vigencia</b><small>Versiones y expedientes afectados</small></div></div><p class="dash-foot">Ámbitos sujetos a revisión; no indica incumplimientos detectados.</p></section>
+</div>
+
+
+
 ## Otras oportunidades de adaptación
 
 | Disposición | Implicación | Evolución propuesta |

@@ -12,6 +12,10 @@ El TDR preliminar de Planning plantea un piloto de 30 días calendario con dos c
 <div class="chapter"><b>DÍA 30</b><strong>Ajustes y transferencia</strong>Código fuente, paquete instalable, dependencias, manual y capacitación.</div>
 </div>
 
+## Dashboard de hitos
+
+<div class="dash-panel"><div class="dash-label">CRONOGRAMA PROPUESTO · 30 DÍAS CALENDARIO</div><h3>Ruta de entrega y validación</h3><div class="timeline-track"><span style="width:23.333%">7 días</span><span style="width:43.333%">13 días</span><span style="width:33.334%">10 días</span></div><div class="timeline-labels"><div><b>Día 07</b><small>Levantamiento</small></div><div><b>Día 20</b><small>Prototipo</small></div><div><b>Día 30</b><small>Transferencia</small></div></div><p class="dash-foot">Plazos previstos, no avance ejecutado.</p></div>
+
 ## Responsabilidades y aceptación
 
 | Área | Aporta | Valida |

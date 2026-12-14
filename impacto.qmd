@@ -26,6 +26,17 @@ Planning interviene en los tres primeros eslabones. Los resultados posteriores d
 
 Escenario ilustrativo: no representa ahorro fiscal comprobado ni predice aumento del devengado.
 
+## Tablero comparativo de escenarios
+
+
+
+<div class="dash-grid">
+<section class="dash-panel"><div class="dash-label">HORAS-PERSONA · ESCENARIOS</div><h3>Capacidad potencialmente liberada</h3><div class="dash-chart" data-chart="scenarios"></div></section>
+<section class="dash-panel"><div class="dash-label">RESPONDE AL SIMULADOR SUPERIOR</div><h3>Carga remanente y liberada</h3><div class="scenario-ring" id="scenario-ring"><div><b id="scenario-pct">30%</b><small>liberado</small></div></div><div class="dash-legend"><span><i style="background:#087f83"></i> Liberado</span><span><i style="background:#dce7ee"></i> Remanente</span></div><p class="dash-foot">Proporción hipotética, no ahorro verificado.</p></section>
+</div>
+
+
+
 ## Qué mediremos antes y después
 
 | Indicador | Fórmula | Fuente |

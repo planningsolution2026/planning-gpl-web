@@ -26,6 +26,23 @@ Adjudicado registrado sin catálogo
 :::
 :::
 
+## Tablero de análisis integrado
+
+
+
+<div class="dash-grid">
+<section class="dash-panel"><div class="dash-label">REGISTROS OBSERVADOS</div><h3>Actividad mensual</h3><div class="dash-chart" data-chart="monthly"></div></section>
+<section class="dash-panel"><div class="dash-label">UNIVERSO DE 217</div><h3>Distribución por objeto</h3><div class="dash-chart" data-chart="object"></div></section>
+<section class="dash-panel"><div class="dash-label">20 EXPEDIENTES</div><h3>Estados del segmento</h3><div class="dash-chart" data-chart="status"></div></section>
+<section class="dash-panel"><div class="dash-label">18 CON DATO CONOCIDO</div><h3>Participación por proceso</h3><div class="dash-chart" data-chart="bidders"></div></section>
+<section class="dash-panel"><div class="dash-label">SERVICIOS Y CONSULTORÍAS</div><h3>Foco por número de expedientes</h3><div class="dash-chart" data-chart="focus"></div></section>
+<section class="dash-panel"><div class="dash-label">RANGO TOTAL · HORAS-PERSONA</div><h3>Carga preparatoria estimada</h3><div class="dash-chart" data-chart="effort"></div></section>
+</div>
+
+
+
+El panel permite comparar frecuencia, situación administrativa y concurrencia sin confundir sus denominadores. El rango de esfuerzo es una estimación, no una medición histórica.
+
 ## 1. Volumen y concentración
 
 ```{r}
