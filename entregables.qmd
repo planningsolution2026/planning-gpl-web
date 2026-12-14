@@ -1,18 +1,44 @@
 ---
-title: "04 / Entregables"
+title: "04 / Comprobar los resultados"
+page-layout: full
 ---
-## Tres salidas principales de la beta
+## Tres documentos que deben contar la misma historia
 
-| Documento | Qué resuelve | Validación |
-|---|---|---|
-| Informe de determinación de necesidad | Objeto, alternativas, brecha institucional, beneficio y evidencia | Requirente y unidades técnicas |
-| Estudio de costos y presupuesto referencial | Rubros, dedicación, fuentes y totales | Requirente y Finanzas |
-| Términos de referencia | Productos, metodología, plazo, perfiles, equipos y pagos | Requirente, Compras y Jurídico |
+<div class="chapter-grid">
+<div class="chapter"><b>01 / JUSTIFICAR</b><strong>Informe de necesidad</strong>Problema, alternativas, brecha institucional, beneficio y respaldos.</div>
+<div class="chapter"><b>02 / COSTEAR</b><strong>Estudio de costos</strong>Rubros, cantidades, tarifas, dedicación y fuentes.</div>
+<div class="chapter"><b>03 / CONTRATAR</b><strong>Términos de referencia</strong>Alcance, productos, metodología, plazo, perfiles y aceptación.</div>
+</div>
 
-## Expediente complementario
+## Ejemplo de conciliación documental
 
-Guía MVP, validaciones, checklist GPL, entrevista, memorando, aviso, datos para proyecto de orden, comparación de proformas, matriz de recepción e índice de remisión. Plantillas demostrativas, no documentos oficiales emitidos. El aviso y orden corresponden a ínfima cuando proceda.
+Si un producto exige trabajo de campo, debe reflejarse en la metodología, el equipo, la dedicación, el cronograma y el presupuesto. Si cambia el alcance, se revisan las salidas afectadas, sin introducir firmas o aprobaciones ficticias.
+
+| Campo | Informe | Costos | TDR |
+|---|---|---|---|
+| Objeto | Justificación | Base del costeo | Alcance |
+| Producto | Beneficio | Recursos | Entrega verificable |
+| Plazo | Oportunidad | Dedicaciones | Cronograma |
+| Personal/equipo | Brecha interna | Cantidades y tarifas | Requisitos proporcionales |
+
+## Ejemplo cuantitativo de costeo (ficticio)
+
+| Rubro | Cantidad | Tarifa USD | Subtotal USD |
+|---|---:|---:|---:|
+| Especialista | 20 jornadas | 150 | 3.000 |
+| Técnico | 30 jornadas | 90 | 2.700 |
+| Equipo | 10 jornadas | 80 | 800 |
+| Movilización | 5 salidas | 100 | 500 |
+| **Subtotal ilustrativo** | | | **7.000** |
+
+No es precio de mercado ni presupuesto oficial. Faltan rubros indirectos y otros costos aplicables, según el objeto y sus respaldos.
+
+## Evidencias complementarias
+
+Checklist GPL, memorando de remisión, matrices de validación, comparación de proformas, recepción e índice del expediente. Aviso y proyecto de orden solo cuando corresponda a ínfima cuantía. Las plantillas no constituyen actos administrativos.
 
 ## Criterios de aceptación
 
-Una fuente común para los documentos; trazabilidad; alerta de faltantes críticos; exportación editable; conciliación de totales; manual y reproducción por TIC. Las certificaciones y autorizaciones pertenecen al GPL.
+Los documentos deben compartir datos consistentes; cada alerta debe indicar responsable, fuente y acción; los totales deben conciliar; las salidas deben ser editables y reproducibles por la contraparte. Ninguna certificación se genera como si hubiera sido emitida por el GPL.
+
+[Continuar: medir el impacto →](impacto.qmd){.cta}

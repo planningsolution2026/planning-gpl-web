@@ -1,20 +1,42 @@
 ---
-title: "06 / Implementación y decisión"
+title: "06 / Actuar: piloto y transferencia"
+page-layout: full
 ---
-## Piloto de 30 días, sujeto a alcance acordado
+## Una prueba acotada antes de escalar
 
-| Hito | Producto | Aceptación |
+El TDR preliminar de Planning plantea un piloto de 30 días calendario con dos casos de validación: servicio de impresión de manuales y consultoría de prefactibilidad turística. El caso vial mostrado en la exposición es demostrativo; modificar los casos del piloto requiere acordar el alcance.
+
+<div class="chapter-grid">
+<div class="chapter"><b>DÍA 07</b><strong>Mapa y ficha única</strong>Flujos, catálogo de controles y guion de pruebas.</div>
+<div class="chapter"><b>DÍA 20</b><strong>Prototipo y pruebas</strong>Borradores, alertas, matriz contractual y comparación de tiempos.</div>
+<div class="chapter"><b>DÍA 30</b><strong>Ajustes y transferencia</strong>Código fuente, paquete instalable, dependencias, manual y capacitación.</div>
+</div>
+
+## Responsabilidades y aceptación
+
+| Área | Aporta | Valida |
 |---|---|---|
-| Inicio | Levantamiento, formatos, línea base, dos casos anonimizados | Alcance acordado |
-| Intermedio | Prototipo y pruebas comparativas | Coherencia y alertas |
-| Día 30 | Ajustes, código, manual, capacitación y transferencia | Reproducción por contraparte |
+| Requirente | Insumos técnicos y formatos | Coherencia y utilidad |
+| Compras | Checklist y flujo | Controles y remisión |
+| Jurídico | Interpretación vigente | Reglas y límites |
+| Talento Humano / TIC | Capacidad institucional | Evidencias y seguridad |
+| Finanzas | Datos presupuestarios | Conciliación y medición |
+| Planning | Prototipo, pruebas y documentación | Reproducción técnica con contraparte |
 
-## Seguridad antes de operación real
+La ficha de levantamiento solicita dos expedientes anonimizados, formatos vigentes, ejemplo de devolución y ficha TIC. No se necesitan datos personales para probar el prototipo.
 
-La evaluación preliminar no es una auditoría. Exige HTTPS, cuentas individuales, MFA, permisos por expediente, aislamiento de conversores, antivirus, bitácora, conciliación de importes, copias cifradas y restauración probada. TIC valida antes del uso real.
+## Seguridad y límites
+
+Antes de operar con expedientes reales: HTTPS, MFA, permisos por rol, aislamiento de conversores, antivirus, bitácoras, respaldo cifrado y restauración probada. La revisión preliminar no constituye auditoría. El piloto del TDR no incluye instalación en infraestructura GPL, integración SOCE, alojamiento externo, licencias recurrentes ni puesta en producción.
 
 ## Decisión solicitada
 
-Designar responsables y facilitar dos expedientes anonimizados, formatos vigentes, datos PAC/financieros y ficha TIC. Acordar alcance y aceptación antes de una eventual contratación por la vía legal aplicable.
+Designar contraparte, aprobar el levantamiento de alcance y definir criterios de aceptación. La eventual contratación debe seguir el objeto completo, clasificación y modalidad legal aplicable; no se propone dividir prestaciones ni predeterminar proveedor.
 
-> No proponemos digitalizar la burocracia. Proponemos transformar la contratación pública en una capacidad estratégica para ejecutar el desarrollo provincial.
+::: {.hero}
+## No proponemos digitalizar la burocracia.
+
+Proponemos transformar la contratación pública en una capacidad estratégica para ejecutar el desarrollo provincial.
+:::
+
+[Volver al inicio](index.qmd){.cta}

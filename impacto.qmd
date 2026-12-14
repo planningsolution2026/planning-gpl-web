@@ -1,27 +1,49 @@
 ---
-title: "05 / Impacto institucional"
+title: "05 / Medir el impacto institucional"
+page-layout: full
 ---
-## La cadena de riesgo
+## ¿Cómo se conecta la preparación con la ejecución?
 
-Expediente incompleto → devoluciones → demora de publicación → menor ventana de contratación y ejecución → riesgo de no devengar oportunamente. Los desiertos también pueden responder a condiciones de mercado y factores externos.
+```{mermaid}
+flowchart LR
+ A[Expediente incompleto] --> B[Reproceso]
+ B --> C[Demora]
+ C --> D[Menor ventana de ejecución]
+ D --> E[Riesgo de no devengar]
+```
+
+Planning interviene en los tres primeros eslabones. Los resultados posteriores dependen también de mercado, disponibilidad presupuestaria, adjudicación, ejecución contractual y recepción.
 
 ## Simulador de capacidad liberada
 
-::: {.panel}
-```{=html}
-<label for="reduccion">Reducción hipotética del tiempo: <strong id="pct">30%</strong></label><input id="reduccion" type="range" min="0" max="60" step="5" value="30"><p>Horas-persona potencialmente liberadas</p><output id="horas" class="sim-value">316–574 h</output><div class="track"><div class="fill" id="simbar" style="width:30%"></div></div>
-```
+<div class="panel">
+<label for="reduccion">Reducción hipotética del tiempo: <strong id="pct">30%</strong></label><input id="reduccion" type="range" min="0" max="60" step="5" value="30">
+<label for="tarifa">Valor hipotético de una hora-persona (USD)</label><input id="tarifa" type="number" min="0" value="10" step="1">
+<div class="kpis"><div class="kpi"><strong id="horas">316–574 h</strong>Horas-persona liberadas</div><div class="kpi"><strong id="valor">$3.162–$5.736</strong>Valor equivalente del tiempo</div><div class="kpi"><strong id="jornadas">40–72</strong>Jornadas-persona de ocho horas</div></div>
+<p>Carga de referencia: 1.054–1.912 horas</p><div class="track"><div class="fill" style="width:100%"></div></div>
+<p>Proporción hipotética liberada</p><div class="track"><div class="fill" id="simbar" style="width:30%"></div></div>
+</div>
 
-Escenario ilustrativo, no ahorro comprobado.
-:::
+Escenario ilustrativo: no representa ahorro fiscal comprobado ni predice aumento del devengado.
+
+## Qué mediremos antes y después
 
 | Indicador | Fórmula | Fuente |
 |---|---|---|
-| Tiempo activo preparatorio | Horas por expediente | Bitácora |
+| Tiempo activo | Horas por expediente | Bitácora por tarea |
 | Devoluciones | Devueltos / revisados | Compras |
 | Completitud | Controles con evidencia / aplicables | Checklist |
+| Concurrencia | Oferentes por proceso comparable | SOCE |
 | Desiertos | Desiertos / concluidos comparables | SOCE |
-| Ejecución presupuestaria | Devengado / codificado | Finanzas |
 | Desviación PAC | Días entre fecha prevista y efectiva | PAC y SOCE |
+| Ejecución | Devengado / codificado | Finanzas |
 
-Cruzar código de proceso, proyecto POA, partida, PAC, fechas, certificación, compromiso, devengado y causa de demora. Los datos actuales no acreditan una tasa de ejecución ni un efecto causal.
+## Cómo probar el vínculo presupuestario
+
+Construir una tabla por proyecto POA y partida con código de proceso, PAC, fechas previstas y reales, certificación, compromiso, devengado y causa documentada de demora. Comparar expedientes de alcance semejante y separar espera de insumos de tiempo activo. Dos casos piloto no permiten extrapolar causalmente resultados al universo del GPL.
+
+::: {.note}
+**Conclusión:** la meta es reducir reprocesos evitables y liberar capacidad de gestión. La ejecución presupuestaria debe evaluarse con datos financieros, no con la diferencia entre montos referenciales y adjudicados.
+:::
+
+[Continuar: acordar un piloto →](implementacion.qmd){.cta}

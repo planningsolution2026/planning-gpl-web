@@ -1,32 +1,59 @@
 ---
-title: "03 / Plataforma Planning"
+title: "03 / Resolver con Planning"
+page-layout: full
 ---
-## Un expediente, una fuente de información
+[UNA FICHA ÚNICA, MÚLTIPLES CONTROLES]{.eyebrow}
 
-La beta del 13 de diciembre guía la preparación de consultorías con R y Shiny. No sustituye al SOCE ni evalúa oficialmente ofertas.
+## ¿Cómo pasamos de documentos aislados a un expediente coherente?
 
-```{mermaid}
-flowchart TD
- A[Necesidad y objeto] --> B[Capacidades internas y evidencia]
- B --> C[CPC y alcance]
- C --> D[Personal, equipos, costos y dedicación]
- D --> E[Coherencia documental]
- E --> F[Informe, presupuesto y TDR]
- F --> G[Revisión institucional]
-```
+<div class="chapter-grid">
+<div class="chapter"><b>ENTRADA</b><strong>Datos estructurados</strong>Objeto, necesidad, productos, responsables, plazo, personal y equipos.</div>
+<div class="chapter"><b>PROCESAMIENTO</b><strong>Reglas y validación</strong>Completitud, coherencia, proporcionalidad y respaldo.</div>
+<div class="chapter"><b>SALIDA</b><strong>Documentos editables</strong>Borradores, alertas y registro de revisión humana.</div>
+</div>
+
+## Recorrido didáctico: fiscalización vial
+
+Caso ilustrativo de una obra vial, sin datos de un procedimiento real. La beta Shiny disponible guía consultorías; los controles avanzados son propuesta de ampliación.
+
+| Paso | El usuario registra | La solución verifica |
+|---|---|---|
+| 1. Necesidad | Problema, competencia y objetivo | Información mínima y objeto |
+| 2. Capacidades | Personal, disponibilidad y equipos | Brechas y certificaciones pendientes |
+| 3. Alcance | Tramos, actividades, productos y cronograma | Correspondencia con la obra |
+| 4. Equipo técnico | Perfiles, experiencia y dedicación | Coherencia y proporcionalidad propuesta |
+| 5. Costos | Cantidad, unidad, tarifa y respaldo | Totales y faltantes |
+| 6. Revisión | CPC, PAC, certificación, observaciones | Pendientes antes de remitir |
+| 7. Exportación | Solicitud de borradores | Informe, estudio de costos y TDR |
+
+## Prueba interactiva de control preventivo
+
+Esta demostración web ilustra una lógica de control propuesta, no es la aplicación operativa.
+
+<div class="panel">
+<p><strong>Fiscalización vial / expediente ficticio</strong></p>
+<label class="checkrow"><input type="checkbox" class="gate"> Necesidad especializada motivada</label>
+<label class="checkrow"><input type="checkbox" class="gate"> Certificación de talento humano</label>
+<label class="checkrow"><input type="checkbox" class="gate"> Evidencia sobre equipos y tecnología</label>
+<label class="checkrow"><input type="checkbox" class="gate"> Productos, personal y dedicación coherentes</label>
+<label class="checkrow"><input type="checkbox" class="gate"> Costos respaldados y conciliados</label>
+<label class="checkrow"><input type="checkbox" class="gate"> Revisión jurídica y técnica registrada</label>
+<div class="track"><div id="gatebar" class="fill" style="width:0%"></div></div>
+<p id="gatestatus" class="sim-value" aria-live="polite">0/6 controles</p>
+<p id="gatehint">Pendiente de revisión: no remitir todavía.</p>
+</div>
+
+## Madurez funcional
 
 | Funcionalidad | Estado |
 |---|---|
-| Entrevista guiada, tres casos de consultoría | Beta |
-| Estudio de costos por cantidad, dedicación, tarifa y fuente | Beta; conciliación manual |
-| Descarga Word, Markdown y CSV | Beta; Word requiere Pandoc |
-| Alertas de respaldos, CPC, PAC, certificaciones | Beta registra pendientes |
-| Motor versionado COOTAD, bloqueo y certificaciones internas | Ampliación propuesta |
-| Matriz de requisitos de personal y equipos, equivalencias y proporcionalidad | Propuesta; no calificación automática |
-| Permisos, trazabilidad y seguimiento contractual | Sujeto a alcance |
+| Entrevista guiada y tres casos de consultoría | Beta |
+| Estudio de costos por cantidad, tarifa, dedicación y fuente | Beta; conciliación manual |
+| Exportación Word, Markdown y CSV | Beta; Word requiere Pandoc |
+| Alertas de CPC, PAC y respaldos | Beta registra pendientes |
+| Motor COOTAD versionado y filtros avanzados | Propuesta |
+| Seguimiento contractual, usuarios y auditoría | Sujeto al alcance del piloto |
 
-## Demostración local: fiscalización vial
+No publica en SOCE, no califica ofertas, no firma ni autoriza pagos. La aplicación interna no se expone en GitHub Pages.
 
-Elegir fiscalización de vía en la beta interna. Introducir un objeto ficticio, alcance y cronograma. Completar capacidad institucional, productos, CPC, personal, equipo y costos con fuentes simuladas explícitas. Corregir una inconsistencia y descargar las tres salidas. Mostrar pendientes de certificación y revisión humana.
-
-La aplicación operativa no se publica en este sitio.
+[Continuar: ¿qué recibe la institución? →](entregables.qmd){.cta}

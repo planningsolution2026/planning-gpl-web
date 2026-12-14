@@ -1,9 +1,12 @@
 ---
-title: "01 / El problema"
+title: "01 / Entender el problema"
+page-layout: full
 ---
-## Un universo amplio, un foco concreto
+[LA EVIDENCIA ANTES DE LA SOLUCIÓN]{.eyebrow}
 
-217 registros recopilados al 10 de diciembre. El segmento prioritario comprende 20 expedientes de servicios no catalogados y consultorías, con USD 4,57 millones referenciales.
+## ¿Dónde se concentra la oportunidad de mejora?
+
+La base reúne 217 registros publicados entre marzo y diciembre de 2026. No debe confundirse una orden de catálogo con un procedimiento competitivo ni asumirse que se trata del universo completo anual.
 
 ::: {.kpis}
 ::: {.kpi}
@@ -14,7 +17,7 @@ Referencial sin catálogo
 ::: {.kpi}
 **$10,21 M**
 
-Adjudicado sin catálogo
+Adjudicado registrado sin catálogo
 :::
 ::: {.kpi}
 **$409.809**
@@ -23,27 +26,82 @@ Adjudicado sin catálogo
 :::
 :::
 
-## Distribución por objeto
+## 1. Volumen y concentración
 
 ```{r}
+#| fig-width: 10
+#| fig-height: 4
 source('R/diagnostico.R')
-barras('objeto', 'Registros por objeto')
+barras('objeto','Distribución de 217 registros por objeto')
 ```
 
-## Estado del segmento prioritario
+Bienes representa el 70,5% de registros; sin embargo, la complejidad de un expediente no depende únicamente de su frecuencia. Consultoría demanda articular productos, personal, dedicación y costos; servicios exige definir volúmenes, niveles y referencias comparables.
 
 ```{r}
-barras('estado', 'Expedientes por estado observado')
+#| fig-width: 10
+#| fig-height: 4
+mensual()
 ```
 
-Nueve de los 18 expedientes con número de oferentes conocido registraron uno o dos participantes. La concurrencia reducida no demuestra incumplimiento.
+Julio y agosto reúnen 126 registros (58,1%). Esto sugiere examinar la programación y carga de revisión durante picos; no demuestra saturación administrativa.
 
-```{r}
-barras('oferentes', 'Número de oferentes / expedientes')
-```
+## 2. Foco: veinte expedientes sin catálogo
 
-::: {.note}
-Presupuesto referencial menos adjudicado no equivale a baja ejecución presupuestaria. Se requiere conciliar PAC, POA, codificado, compromiso y devengado.
+::: {.kpis}
+::: {.kpi}
+**13**
+
+Consultorías · USD 1,05 M
+:::
+::: {.kpi}
+**7**
+
+Servicios · USD 3,52 M
+:::
+::: {.kpi}
+**$4,57 M**
+
+Referencial del segmento
+:::
 :::
 
-Fuente: cuatro bases de trabajo del paquete GPL; indicadores agregados. [Datos abiertos SERCOP](https://datosabiertos.compraspublicas.gob.ec/).
+```{r}
+#| fig-width: 10
+#| fig-height: 3.8
+barras('estado','Estado observado del segmento prioritario')
+```
+
+Dos consultorías desiertas, tres expedientes sin adjudicación publicada y dos en curso requieren lecturas diferentes. No se atribuye su situación a errores preparatorios sin revisar resoluciones y cronologías.
+
+```{r}
+#| fig-width: 10
+#| fig-height: 3.8
+barras('oferentes','Participación: 18 expedientes con dato conocido')
+```
+
+**9 de 18** registran uno o dos oferentes. Es una señal para revisar requisitos, difusión y condiciones de mercado; no prueba restricciones indebidas.
+
+## 3. El costo operativo de preparar
+
+```{r}
+#| fig-width: 10
+#| fig-height: 4
+tiempos()
+```
+
+| Tipo de expediente | Días hábiles orientativos | Qué concentra el trabajo |
+|---|---:|---|
+| Servicio estándar | 10–18 | Alcance, cantidades, comparables y proformas |
+| Servicio complejo | 15–25 | Levantamiento técnico y condiciones operativas |
+| Consultoría ordinaria | 12–22 | Productos, dedicación, perfiles y estudio de costos |
+| Estudios de puentes | 20–35 | Insumos base, trabajo de campo y coordinación |
+
+El informe de sustento distingue tiempo calendario, días hábiles y horas activas. El total de 1.054–1.912 horas equivale a 132–239 jornadas-persona de ocho horas, no a un plazo secuencial. Dos expedientes de referencia documentan 10 y 13 días calendario de cierre, no de preparación integral.
+
+::: {.note}
+**Conclusión:** el punto de intervención es la calidad y coordinación del expediente antes de publicar. La diferencia entre referencial y adjudicado no mide ejecución presupuestaria. Hace falta conciliar PAC, POA, codificado, compromiso y devengado.
+:::
+
+[Continuar: ¿qué exige el nuevo COOTAD? →](normativa.qmd){.cta}
+
+Fuentes: Prefectura_Loja_Procesos_SERCOP_2026.csv; GPL_2026_Servicios_Consultorias_Sin_Catalogo.csv; GPL_2026_Matriz_Tiempos_Preparatorios.csv; Planning_Loja_Oferentes_2026.csv; informe de sustento de fase preparatoria, 10/12/2026. [Datos abiertos SERCOP](https://datosabiertos.compraspublicas.gob.ec/).

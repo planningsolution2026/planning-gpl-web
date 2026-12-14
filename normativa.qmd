@@ -1,27 +1,62 @@
 ---
-title: "02 / El nuevo escenario normativo"
+title: "02 / Anticipar el nuevo escenario normativo"
+page-layout: full
 ---
-## Reforma publicada el 9 de diciembre de 2026
+[DE LA NORMA A LA EVIDENCIA]{.eyebrow}
 
-Registro Oficial, tercer suplemento 425. [Fuente oficial](https://www.registroficial.gob.ec/tercer-suplemento-no-425/).
+## ¿Qué cambia para la gestión del GPL?
 
-| Disposición | Implicación | Control propuesto |
+La reforma publicada el 9 de diciembre de 2026 en el tercer suplemento 425 del Registro Oficial refuerza la necesidad de justificar decisiones institucionales. [Consultar fuente oficial](https://www.registroficial.gob.ec/tercer-suplemento-no-425/).
+
+::: {.hero}
+[ARTÍCULO 278.2]{.eyebrow}
+
+## Antes de contratar una consultoría, demostrar por qué se necesita.
+
+La plataforma propuesta convierte las condiciones normativas en preguntas, evidencias y responsables. La respuesta no puede limitarse a marcar una casilla.
+:::
+
+| Pregunta de control | Evidencia que debe solicitarse | Tratamiento |
 |---|---|---|
-| Art. 278.2 | Consultoría especializada y justificación de capacidades internas | Filtro de personal, competencias, equipos, tecnología y certificaciones |
-| Art. 278.1 | Participación local conforme a condiciones y excepciones legales | Verificación de aplicabilidad y motivación |
-| Art. 274.1 | Seguimiento de obras inconclusas o paralizadas | Alertas |
-| Art. 363 | Administración digital | Alineación TIC |
-| Art. 129 | Competencia vial y coordinación | Verificar competencia |
-| Transitoria séptima | Adecuación de pliegos y SOCE | Actualización versionada |
+| ¿Es una necesidad especializada? | Informe técnico y descripción de productos | Revisar pertinencia |
+| ¿Puede atenderse internamente? | Certificación de talento humano, competencias y disponibilidad | Elevar a revisión si hay capacidad suficiente |
+| ¿Existen equipos o tecnología adecuados? | Inventario, disponibilidad y certificación técnica | Identificar brechas |
+| ¿Es actividad ordinaria o permanente? | Análisis de funciones y objeto | Alerta de posible prohibición |
+| ¿Está motivada la decisión? | Alternativas, sustento y aprobaciones aplicables | Registrar trazabilidad |
 
-## Puerta de decisión para consultoría
+## Del control normativo al flujo de decisión
 
-1. ¿Es una necesidad especializada y no una actividad ordinaria o permanente?
-2. ¿Puede atenderse con personal permanente competente? ¿Existe certificación?
-3. ¿Existen equipos y tecnología adecuados? ¿Hay respaldo técnico?
-4. ¿Se justifican alternativas, alcance, necesidad y mejor valor por dinero?
-5. ¿Están completos los respaldos? Si no, devolver a revisión.
+```{mermaid}
+flowchart TD
+ A[Definir necesidad] --> B{¿Especializada?}
+ B -->|No o incierto| H[Revisión jurídica y técnica]
+ B -->|Sí| C{¿Capacidad interna suficiente?}
+ C -->|Sí| H
+ C -->|No, con respaldo| D[Verificar equipo y tecnología]
+ D --> E{¿Certificaciones completas?}
+ E -->|No| F[Subsanar evidencia]
+ E -->|Sí| G[Preparar expediente y someter a aprobación]
+ F --> E
+```
 
-Jurídico debe validar vigencia y transición de cada regla. La contratación de Planning, si se clasifica como consultoría, también está sujeta a estas condiciones.
+El diagrama es una propuesta de control, no un dictamen ni un sustituto de certificaciones.
 
-[LOSNCP](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2025/10/LOSNCP-RO-140-07-X-2025-1.pdf). Verificar actualizaciones antes de uso real.
+## Otras oportunidades de adaptación
+
+| Disposición | Implicación | Evolución propuesta |
+|---|---|---|
+| 278.1 | Participación local conforme a condiciones y excepciones | Control de aplicabilidad y motivación |
+| 274.1 | Seguimiento de obras inconclusas o paralizadas | Alertas de cartera |
+| 363 | Administración digital | Gestión electrónica trazable |
+| 129 | Competencia vial y coordinación | Verificación de competencia |
+| Transitoria séptima | Adecuación de pliegos y SOCE | Reglas versionadas |
+
+## No todos los expedientes se preparan igual
+
+El sustento técnico de Planning distingue el estudio de mercado de servicios (Reglamento, art. 73) del estudio de costos de consultoría (art. 164). En servicios se procuran tres proformas cuando aplica, sin convertirlo en obligación absoluta de obtenerlas. En consultoría se costean productos, dedicaciones, equipos, directos e indirectos conforme al régimen aplicable. Jurídico debe confirmar vigencia, excepciones y transición antes del uso institucional.
+
+::: {.note}
+**Conclusión:** una solución útil debe traducir requisitos legales en controles verificables, sin sustituir el criterio de los responsables. Esto también aplica a una eventual contratación de la propia plataforma.
+:::
+
+[Continuar: recorrer la plataforma →](plataforma.qmd){.cta}
