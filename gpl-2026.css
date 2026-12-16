@@ -1,0 +1,70 @@
+/* GPL 2026 · identidad visual de la propuesta independiente de Planning & Solution.
+   Referencia cromática: sitio público y PDOT de la Prefectura de Loja. */
+:root {
+  --gpl-ink:#241A35; --gpl-violet:#4B2576; --gpl-purple:#64388A; --gpl-deep:#30184E;
+  --gpl-green:#277845; --gpl-accent:#76BC58; --gpl-paper:#FAF8FC; --gpl-line:#E3D8EB;
+  --gpl-muted:#635770; --gpl-tint:#F1EBF6; --gpl-white:#FFFFFF;
+  --navy:var(--gpl-violet); --teal:var(--gpl-green); --mint:#D5EACF;
+  --paper:var(--gpl-paper); --ink:var(--gpl-ink); --muted:var(--gpl-muted);
+  --accent:var(--gpl-violet); --surface:var(--gpl-white);
+}
+body{background:var(--gpl-paper);color:var(--gpl-ink)}
+body::before{content:"";display:block;position:fixed;inset:0 0 auto;height:4px;z-index:5;pointer-events:none;background:linear-gradient(90deg,var(--gpl-violet) 0 82%,var(--gpl-accent) 82%)}
+a,.source{color:var(--gpl-violet)}a:hover,.source:hover{color:#291541}.eyebrow,.dash-label{color:var(--gpl-green)}
+.navbar,.navbar.bg-primary,.nav-footer{background:var(--gpl-deep)!important;color:#fff}
+.navbar{border-bottom:3px solid var(--gpl-accent)}
+.nav-footer a,.navbar .nav-link,.navbar .navbar-brand{color:#fff}
+.hero,.deck .opener{
+ background:radial-gradient(ellipse at 102% -4%,#7f4b9e 0,transparent 56%),
+            linear-gradient(125deg,var(--gpl-deep),var(--gpl-violet) 70%,#583082);
+ color:#fff;
+}
+.hero h2,.hero p,.deck .opener h1,.deck .opener .eyebrow,.deck .opener .takeaway{color:#fff}
+.deck .opener h1{letter-spacing:-.06em}
+.deck .opener .eyebrow{letter-spacing:.09em;color:#dbf3d3}
+.deck .opener .tile{background:#522b73;border-color:#986db1;color:#fff}
+.deck .opener .tile strong{color:#d1f2c8}
+.deck .opener .takeaway{border-left-color:var(--gpl-accent)}
+.deck,.deck:has(.slide:not([hidden])){background:radial-gradient(ellipse at 98% 0,#EFE5F5,transparent 42%),var(--gpl-paper)}
+.deck .slide h1,.deck .slide h2{color:var(--gpl-deep)}
+.deck .opener h1,.deck .opener h2{color:#fff}
+.deck .slide:not(.opener) h2{max-width:26ch}
+.slide .source{color:var(--gpl-violet)}
+.slide .takeaway{border-left-color:var(--gpl-green);color:var(--gpl-muted)}
+.slide .tag,.stage{color:var(--gpl-green);border-color:#9BBFA1}
+.tile,.kpi,.panel,.chapter,.dash-panel,.art{border-color:var(--gpl-line)}
+.tile strong,.num,.kpi strong,.dash-donut b,.scenario-ring b{color:var(--gpl-violet)}
+.dash-panel{box-shadow:0 6px 21px #30184E0D}
+.dash-foot,.dash-donut small,.scenario-ring small,.status-list small,.timeline-labels small{color:var(--gpl-muted)}
+.dash-bar-track,.track{background:var(--gpl-tint)}
+.fill{background:linear-gradient(90deg,var(--gpl-green),#61A459)}
+.note,.visual-flow>div,.doc-leaves>div{background:#EAF4E9;border-color:#B6D0B4;color:#25462E}
+.status-list>div{background:#F6F1F8}
+.status-dot.teal{background:var(--gpl-green)}.status-dot.amber{background:#987616}.status-dot.gray{background:#86778E}
+.cycle-core,.doc-source,.timeline-track span:first-child,.insight-strip>div{background:var(--gpl-violet);color:#fff}
+.cycle-core small,.insight-strip strong{color:#DDF5D6}
+.cycle-ring:before{border-color:#AC8CBD}
+.cycle-node{background:#F0E8F6;border-color:#CEB8DD;color:var(--gpl-deep)}
+.cycle-node small,.visual-flow small{color:var(--gpl-green)}
+.doc-branch,.doc-branch:before{border-color:#AA8EBB}
+.timeline-track span:nth-child(2){background:var(--gpl-green)}.timeline-track span:nth-child(3){background:#5A8B48}
+.deck .table-wrap{border-color:var(--gpl-line)}
+thead,.deck table thead{background:#EAE0F0;color:var(--gpl-deep)}
+.deck .slide table tr:nth-child(even){background:#F9F6FB}
+.deck .deck-nav,.deck > nav,.demo-bar,.show-head{background:var(--gpl-deep);color:#fff;border-color:#7c5c93}
+.deck .deck-nav button,.deck > nav button{background:#58367A;color:#fff;border-color:#9073A5}
+button.primary,.deck-nav .primary,.deck > nav button.primary,.cta{
+ background:var(--gpl-green);border-color:var(--gpl-green);color:#fff!important
+}
+.deck-nav .primary:hover,.cta:hover,button.primary:hover{background:#155B30}
+.deck-nav progress,.deck > nav progress{accent-color:var(--gpl-accent)}
+:focus-visible,.deck-nav :focus-visible{outline:3px solid #8055A2;outline-offset:3px}
+.deck-nav :focus-visible,.opener :focus-visible,.deck > nav :focus-visible{outline-color:#C3EDA8}
+.handoff{border-left-color:var(--gpl-green)}.talk,.show-foot .tag{color:#31583A}
+.gpl-proposal-mark{display:inline-flex;align-items:center;gap:.45rem;border:1px solid #b8a0ca;border-radius:.3rem;padding:.28rem .58rem;background:#3a2056;color:#fff;font-weight:750;font-size:clamp(.65rem,1.1vw,.85rem);letter-spacing:.025em;margin:0 0 .65rem}
+.gpl-proposal-mark::before{content:"";width:.56rem;height:.56rem;border-radius:50%;background:var(--gpl-accent)}
+body.gpl-deck:not(:has(.deck-nav)) .deck{background:radial-gradient(ellipse at 98% 0,#F0E4F6,transparent 62%),var(--gpl-paper)}
+body.gpl-deck:not(:has(.deck-nav)) .slide:not(.opener) .note{background:transparent;border:0;padding:0;color:var(--gpl-muted)}
+body.gpl-deck:not(:has(.deck-nav)) .slide .card{border-color:var(--gpl-line)}
+body.gpl-deck:not(:has(.deck-nav)) .slide .fill{background:var(--gpl-green)}
+@media print{body::before,.gpl-proposal-mark{display:none}.deck .opener{background:#fff;color:var(--gpl-ink)}.deck .opener h1,.deck .opener .eyebrow,.deck .opener .takeaway{color:var(--gpl-violet)}.deck .opener .tile,.deck .opener .tile strong{background:#fff;color:var(--gpl-violet)}}

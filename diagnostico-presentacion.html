@@ -37,11 +37,11 @@ progress{width:clamp(2rem,11vw,8rem);accent-color:var(--accent)}
 .handoff{border-left:4px solid var(--accent);padding-left:1rem}.handoff p{max-width:66ch}.talk{font-size:.95em;color:#daede9}.actions{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1.25rem}.actions button{min-height:2.7rem}.stage{display:inline-block;padding:.12em .45em;border:1px solid #507386;border-radius:.35em;color:var(--muted);font-size:.75em}.metrics li{margin:.5em 0}.metrics li::marker{color:var(--accent)}
 dialog{width:calc(100% - 1rem);height:calc(100% - 1rem);max-width:none;max-height:none;border:1px solid #507386;border-radius:.65rem;padding:0;background:#0b2133;color:#eef7fb;overflow:hidden}dialog::backdrop{background:#061725df}.demo-shell{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr)}.demo-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.45rem;padding:.45rem .7rem}.demo-bar p{margin:0;font-size:.72em;color:#b2c9da}iframe{display:block;width:100%;height:100%;border:0;background:#eef3f6}
 </style>
-</head>
-<body>
+<link rel="stylesheet" href="gpl-2026.css"></head>
+<body class="gpl-deck">
 <main class="deck">
-<section class="slide" aria-labelledby="s1">
-<p class="eyebrow">Planning &amp; Solution / Gobierno Provincial de Loja</p>
+<section class="slide opener" aria-labelledby="s1">
+<p class="eyebrow">Planning &amp; Solution</p><p class="gpl-proposal-mark">Propuesta para el Gobierno Provincial de Loja · 2026</p>
 <h1 id="s1" tabindex="-1">Contratar mejor.<br>Ejecutar mejor.</h1>
 <p>Del diagnóstico del GPL a una prueba en vivo: detectar un error antes de publicar, corregirlo y dejar evidencia de la revisión.</p><button id="jump-demo" type="button">Ir a la prueba en vivo</button>
 <p class="note">Corte de datos: 10 de diciembre de 2026. Usa ← y → o los botones para avanzar.</p>
@@ -120,7 +120,7 @@ let current=0;
 const liveIndex=slides.findIndex(slide=>slide.hasAttribute("data-live"));
 const afterIndex=slides.findIndex(slide=>slide.hasAttribute("data-after"));
 const demo=document.getElementById("live-demo"), picker=document.getElementById("demo-file"), frame=document.getElementById("demo-frame"), status=document.getElementById("demo-status"), openDemo=document.getElementById("open-demo");
-const expectedDemoHash="79879e00a77f5185c60388b2f4a553bf3872cdb1a61313b2da1e908cf2ff234c";
+const approvedDemoHashes=new Set(["79879e00a77f5185c60388b2f4a553bf3872cdb1a61313b2da1e908cf2ff234c","23744e27ab03d54ef18db37eb253348e98855b960a230cd116610ff5024e1b52"]);
 document.getElementById("jump-demo").onclick=()=>show(liveIndex);
 document.getElementById("skip-demo").onclick=()=>show(afterIndex);
 document.getElementById("back-to-slides").onclick=()=>{demo.close();show(afterIndex);};
@@ -134,7 +134,7 @@ picker.addEventListener("change",async()=>{
   if(file.name!=="ABRIR-DEMO-DOCUMENTAL-GAD.html"||file.size>100000)throw new Error("archivo distinto");
   const bytes=await file.arrayBuffer(), sum=await crypto.subtle.digest("SHA-256",bytes);
   const hex=Array.from(new Uint8Array(sum),v=>v.toString(16).padStart(2,"0")).join("");
-  if(hex!==expectedDemoHash)throw new Error("versión distinta");
+  if(!approvedDemoHashes.has(hex))throw new Error("versión distinta");
   if(current!==liveIndex)return;
   frame.srcdoc=new TextDecoder().decode(bytes);
   demo.showModal();

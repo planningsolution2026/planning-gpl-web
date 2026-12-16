@@ -4,6 +4,7 @@ project:
   resources:
     - diagnostico-presentacion.html
     - presentacion-gpl.html
+    - gpl-2026.css
 website:
   title: "PLANNING / GPL"
   navbar:
@@ -20,7 +21,7 @@ website:
 format:
   html:
     theme: cosmo
-    css: styles.css
+    css: [styles.css, gpl-2026.css]
     toc: false
     include-after-body: simulator.html
 execute:
