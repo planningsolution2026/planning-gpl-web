@@ -5,6 +5,8 @@ project:
     - diagnostico-presentacion.html
     - presentacion-gpl.html
     - gpl-2026.css
+    - presentacion-logos/planning-solution.png
+    - presentacion-logos/gobierno-provincial-loja.png
 website:
   title: "PLANNING / GPL"
   navbar:
