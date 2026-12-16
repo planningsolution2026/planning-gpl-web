@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - diagnostico-presentacion.html
+    - presentacion-gpl.html
 website:
   title: "PLANNING / GPL"
   navbar:

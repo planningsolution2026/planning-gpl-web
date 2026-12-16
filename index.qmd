@@ -9,7 +9,9 @@ page-layout: full
 
 Una propuesta de inteligencia normativa, automatización documental y gestión preventiva para convertir la contratación pública en una capacidad estratégica de ejecución.
 
-[Comenzar la exposición →](diagnostico.qmd){.cta}
+[Abrir las diapositivas del GPL →](presentacion-gpl.html){.cta}
+
+[Consultar el diagnóstico en la web](diagnostico.qmd)
 :::
 
 ::: {.kpis}
