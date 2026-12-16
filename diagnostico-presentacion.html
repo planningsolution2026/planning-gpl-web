@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagnóstico de contratación pública · GPL | Planning</title>
+<style>
+:root{color-scheme:dark;--ink:#eef7fb;--muted:#b2c9da;--accent:#64dfcb;--surface:#17374c;--round:1rem}
+*{box-sizing:border-box}
+html,body{min-height:100%;margin:0}
+body{background:#0b2133;color:var(--ink);font:clamp(1rem,2vw,1.6rem)/1.45 system-ui,sans-serif}
+.deck{min-height:100svh;display:grid;grid-template-rows:1fr auto;background:radial-gradient(ellipse at 94% 8%,#1c4757,transparent 55%)}
+.slide{width:min(100%,74rem);margin:auto;padding:clamp(1.25rem,5vw,5rem);align-self:center}
+[hidden]{display:none!important}
+.eyebrow{font-size:.72em;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:800;margin:0 0 .8rem}
+h1,h2{font-size:clamp(2rem,5.7vw,4.6rem);line-height:1.03;margin:.2em 0 .42em;letter-spacing:-.048em}
+p{margin:.7em 0;max-width:52ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem;margin:1.25rem 0}
+.card{background:var(--surface);border:1px solid #3a6073;border-radius:var(--round);padding:1rem}
+.num{display:block;color:var(--accent);font-size:clamp(1.9rem,4.5vw,3.6rem);font-weight:850;line-height:1.08}
+.note{color:var(--muted);font-size:.78em}
+.chart{max-width:47rem;margin:1rem 0}
+.chart p{display:flex;justify-content:space-between;max-width:none;margin:.45rem 0}
+.track{background:#29495c;min-height:.55rem;border-radius:.5rem;overflow:hidden}
+.fill{background:var(--accent);height:.55rem;width:var(--pct)}
+nav{padding:.7rem clamp(1rem,4vw,4rem);display:flex;gap:.55rem;align-items:center;justify-content:center;border-top:1px solid #355568;background:#10263d}
+button{background:#214255;color:var(--ink);border:1px solid #507386;border-radius:.6rem;padding:.68rem .85rem;font:600 .9rem system-ui;cursor:pointer}
+button.primary{background:var(--accent);color:#0a2632;border-color:var(--accent)}
+button:disabled{opacity:.55;cursor:default}
+a{color:var(--accent);text-underline-offset:.18em}
+:focus-visible{outline:3px solid #ffdb80;outline-offset:.25em}
+[tabindex="-1"]:focus{outline:none}
+progress{width:clamp(2rem,11vw,8rem);accent-color:var(--accent)}
+#counter{min-width:3.2rem;text-align:center;font-size:.85rem}
+@media(max-width:540px){.cards{gap:.45rem}.card{padding:.65rem}nav{gap:.35rem}button{padding:.55rem .5rem}}
+@media print{body,.deck{background:#fff;color:#122a3d}.slide,.slide[hidden]{display:block!important;break-after:page;width:100%}.card{background:#f1f6f8}.num,.eyebrow,a,.note{color:#155160}nav{display:none!important}}
+</style>
+</head>
+<body>
+<main class="deck">
+<section class="slide" aria-labelledby="s1">
+<p class="eyebrow">Planning &amp; Solution / Gobierno Provincial de Loja</p>
+<h1 id="s1" tabindex="-1">Contratar mejor.<br>Ejecutar mejor.</h1>
+<p>Diagnóstico ejecutivo: dónde intervenir antes de publicar.</p>
+<p class="note">Corte de datos: 10 de diciembre de 2026. Usa ← y → o los botones para avanzar.</p>
+</section>
+<section class="slide" hidden aria-labelledby="s2">
+<p class="eyebrow">01 · El universo observado</p><h2 id="s2" tabindex="-1">217 registros publicados</h2>
+<div class="cards">
+<div class="card"><strong class="num">$22,89 M</strong>Referencial sin catálogo</div>
+<div class="card"><strong class="num">$10,21 M</strong>Adjudicado registrado sin catálogo</div>
+<div class="card"><strong class="num">$409.809</strong>Órdenes de catálogo</div>
+</div>
+<p class="note">Marzo–diciembre de 2026. El corte no representa necesariamente todo el año. Referencial y adjudicado no miden ejecución presupuestaria.</p>
+</section>
+<section class="slide" hidden aria-labelledby="s3">
+<p class="eyebrow">02 · Concentración</p><h2 id="s3" tabindex="-1">El volumen no es la complejidad</h2>
+<div class="chart">
+<p><span>Bienes · del total de registros</span><b>70,5%</b></p><div class="track" aria-hidden="true"><div class="fill" style="--pct:70.5%"></div></div>
+<p><span>Julio y agosto · 126 de 217</span><b>58,1%</b></p><div class="track" aria-hidden="true"><div class="fill" style="--pct:58.1%"></div></div>
+</div>
+<p>Los picos justifican revisar programación y carga. No demuestran saturación. El reto técnico de servicios y consultorías merece un análisis separado.</p>
+</section>
+<section class="slide" hidden aria-labelledby="s4">
+<p class="eyebrow">03 · Foco del diagnóstico</p><h2 id="s4" tabindex="-1">20 expedientes sin catálogo</h2>
+<div class="cards">
+<div class="card"><strong class="num">13</strong>Consultorías · USD 1,05 M</div>
+<div class="card"><strong class="num">7</strong>Servicios · USD 3,52 M</div>
+<div class="card"><strong class="num">$4,57 M</strong>Referencial del segmento</div>
+</div>
+<p>En <strong>9 de 18</strong> casos con dato conocido hubo uno o dos oferentes. Es una señal para revisar requisitos y condiciones de mercado; no prueba restricciones.</p>
+</section>
+<section class="slide" hidden aria-labelledby="s5">
+<p class="eyebrow">04 · Carga preparatoria</p><h2 id="s5" tabindex="-1">Preparar también consume capacidad</h2>
+<div class="cards">
+<div class="card"><strong class="num">1.054–1.912</strong>Horas-persona estimadas</div>
+<div class="card"><strong class="num">132–239</strong>Jornadas-persona equivalentes</div>
+</div>
+<p>La carga combina alcance, costos, respaldo de mercado y coordinación. Conviene verla antes de comprometer la fecha de publicación.</p>
+<p class="note">Rango orientativo, no medición histórica ni plazo de ejecución. Jornadas de ocho horas.</p>
+</section>
+<section class="slide" hidden aria-labelledby="s6">
+<p class="eyebrow">05 · Decisión propuesta</p><h2 id="s6" tabindex="-1">Validar el expediente antes de publicar</h2>
+<p>Probar con áreas requirentes, Compras, Finanzas y Jurídico un control común de necesidad, costos, requisitos, evidencias y responsables. Medir devoluciones y tiempos de revisión antes de escalar.</p>
+<p class="note">Fuentes: base GPL y matrices de expedientes, concurrencia y tiempos; informe de sustento, 10/12/2026. <a href="diagnostico.html">Consultar diagnóstico original y fuentes</a> · <a href="plataforma.html#piloto-gad">Ver el piloto GAD</a>.</p>
+</section>
+<nav aria-label="Controles de diapositivas">
+<button id="prev" type="button" disabled>Anterior</button>
+<progress id="progress" aria-label="Progreso de la presentación" max="6" value="1"></progress><span id="counter" aria-live="polite">1 / 6</span>
+<button id="next" type="button" class="primary">Comenzar</button>
+</nav>
+</main>
+<script>
+"use strict";
+const slides=[...document.querySelectorAll(".slide")], prev=document.getElementById("prev"), next=document.getElementById("next"), counter=document.getElementById("counter"), progress=document.getElementById("progress");
+let current=0;
+function show(index){
+ if(index<0||index>=slides.length||index===current)return;
+ slides[current].hidden=true; current=index; slides[current].hidden=false;
+ prev.disabled=current===0; next.disabled=current===slides.length-1;
+ next.textContent=current===0?"Comenzar":"Siguiente";
+ progress.value=current+1; counter.textContent=(current+1)+" / "+slides.length;
+ slides[current].querySelector("h1,h2").focus();
+}
+prev.addEventListener("click",()=>show(current-1));
+next.addEventListener("click",()=>show(current+1));
+document.addEventListener("keydown",event=>{
+ if(event.altKey||event.ctrlKey||event.metaKey||event.defaultPrevented)return;
+ if(event.key===" "&&event.target.closest("a,button,input,textarea,select"))return;
+ const target={"ArrowLeft":current-1,"PageUp":current-1,"ArrowRight":current+1,"PageDown":current+1," ":current+1,"Home":0,"End":slides.length-1}[event.key];
+ if(target!==undefined){event.preventDefault();show(target);}
+});
+</script>
+</body>
+</html>
