@@ -67,6 +67,12 @@ Los gráficos son datos agregados del corte disponible, no indicadores de ejecuc
 
 [Conocer el ciclo de actualización normativa →](normativa.qmd#inteligencia-normativa-permanente)
 
+## De la propuesta al piloto
+
+**¿Qué pasa si falta un respaldo?** En el ejercicio local, el expediente no avanza hasta completar la evidencia de la fase. El GPL puede evaluar esa lógica antes de decidir si la adopta en un entorno institucional.
+
+[Ver las cinco fases y el guion de demostración →](plataforma.qmd#piloto-gad){.cta}
+
 ## La ruta de nuestra exposición
 
 <div class="chapter-grid">

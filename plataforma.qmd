@@ -12,6 +12,28 @@ page-layout: full
 <div class="chapter"><b>SALIDA</b><strong>Documentos editables</strong>Borradores, alertas y registro de revisión humana.</div>
 </div>
 
+## Del requerimiento al resultado: piloto GAD {#piloto-gad}
+
+[DEMOSTRACIÓN LOCAL · EXPEDIENTE FICTICIO]{.eyebrow}
+
+El recorrido reproduce las cinco fases del GAD contratante. El equipo puede ver quién interviene, qué evidencia falta y por qué no conviene avanzar. La propuesta de Planning para preparar ofertas es un flujo separado: no accede a expedientes internos del GAD ni decide por la entidad.
+
+| Fase del GAD | Decisión que debe quedar respaldada |
+|---|---|
+| **1. Preparatoria** | El área requirente justifica la necesidad y las áreas competentes revisan planificación, alcance y presupuesto antes de publicar la resolución de inicio. |
+| **2. Precontractual** | La entidad tramita preguntas, evalúa y deja motivada su decisión. La publicación de la resolución correspondiente cierra esta fase. |
+| **3. Suscripción** | Tras notificarse la adjudicación, se verifican los requisitos y garantías que correspondan antes de suscribir el contrato o emitir la orden. |
+| **4. Ejecución** | Administración y, cuando corresponda, fiscalización verifican las obligaciones hasta la recepción definitiva o terminación. |
+| **5. Evaluación posterior** | El GAD contrasta el resultado logrado con la necesidad que motivó la compra y documenta aprendizajes y seguimiento. |
+
+::: {.note}
+**Qué mostrar en vivo:** con la certificación presupuestaria pendiente, el piloto mantiene bloqueado el paso a la revisión precontractual. Al completar los controles del ejemplo, permite avanzar; si se cambia una evidencia anterior, se reinician las revisiones posteriores. Se puede exportar el checklist en CSV y reiniciar el ejercicio.
+:::
+
+**Qué existe hoy:** piloto local de cinco fases y 20 verificaciones simuladas, sin carga ni almacenamiento persistente de expedientes. El ejercicio no certifica cumplimiento jurídico, no registra actos oficiales y no sustituye SOCE. Para uso institucional aún se deben validar permisos por rol, auditoría, seguridad y respaldo con las áreas del GPL.
+
+[Fuente: Reglamento General de la LOSNCP, art. 61](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/REGLAMENTO-DE-LA-LEY-ORGANICA-SISTEMA-NACIONAL-CONTRATACION-PUBLICA.pdf#page=32)
+
 ## Recorrido didáctico: fiscalización vial
 
 Caso ilustrativo de una obra vial, sin datos de un procedimiento real. La beta Shiny disponible guía consultorías; los controles avanzados son propuesta de ampliación.
@@ -28,7 +50,7 @@ Caso ilustrativo de una obra vial, sin datos de un procedimiento real. La beta S
 
 ## Prueba interactiva de control preventivo
 
-Esta demostración web ilustra una lógica de control propuesta, no es la aplicación operativa.
+Este ejercicio de la presentación ilustra seis controles preparatorios. No es el piloto local de cinco fases ni una aplicación institucional.
 
 <div class="panel">
 <p><strong>Fiscalización vial / expediente ficticio</strong></p>
@@ -78,6 +100,7 @@ El sistema conservará el historial de versiones y señalará expedientes potenc
 | Estudio de costos por cantidad, tarifa, dedicación y fuente | Beta; conciliación manual |
 | Exportación Word, Markdown y CSV | Beta; Word requiere Pandoc |
 | Alertas de CPC, PAC y respaldos | Beta registra pendientes |
+| Recorrido GAD completo y exportación de checklist | Piloto local con datos ficticios |
 | Motor COOTAD versionado y filtros avanzados | Propuesta |
 | Seguimiento contractual, usuarios y auditoría | Sujeto al alcance del piloto |
 
