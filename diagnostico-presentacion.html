@@ -34,6 +34,8 @@ progress{width:clamp(2rem,11vw,8rem);accent-color:var(--accent)}
 #counter{min-width:3.2rem;text-align:center;font-size:.85rem}
 @media(max-width:540px){.cards{gap:.45rem}.card{padding:.65rem}nav{gap:.35rem}button{padding:.55rem .5rem}}
 @media print{body,.deck{background:#fff;color:#122a3d}.slide,.slide[hidden]{display:block!important;break-after:page;width:100%}.card{background:#f1f6f8}.num,.eyebrow,a,.note{color:#155160}nav{display:none!important}}
+.handoff{border-left:4px solid var(--accent);padding-left:1rem}.handoff p{max-width:66ch}.talk{font-size:.95em;color:#daede9}.actions{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1.25rem}.actions button{min-height:2.7rem}.stage{display:inline-block;padding:.12em .45em;border:1px solid #507386;border-radius:.35em;color:var(--muted);font-size:.75em}.metrics li{margin:.5em 0}.metrics li::marker{color:var(--accent)}
+dialog{width:calc(100% - 1rem);height:calc(100% - 1rem);max-width:none;max-height:none;border:1px solid #507386;border-radius:.65rem;padding:0;background:#0b2133;color:#eef7fb;overflow:hidden}dialog::backdrop{background:#061725df}.demo-shell{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr)}.demo-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.45rem;padding:.45rem .7rem}.demo-bar p{margin:0;font-size:.72em;color:#b2c9da}iframe{display:block;width:100%;height:100%;border:0;background:#eef3f6}
 </style>
 </head>
 <body>
@@ -41,7 +43,7 @@ progress{width:clamp(2rem,11vw,8rem);accent-color:var(--accent)}
 <section class="slide" aria-labelledby="s1">
 <p class="eyebrow">Planning &amp; Solution / Gobierno Provincial de Loja</p>
 <h1 id="s1" tabindex="-1">Contratar mejor.<br>Ejecutar mejor.</h1>
-<p>Diagnóstico ejecutivo: dónde intervenir antes de publicar.</p>
+<p>Del diagnóstico del GPL a una prueba en vivo: detectar un error antes de publicar, corregirlo y dejar evidencia de la revisión.</p><button id="jump-demo" type="button">Ir a la prueba en vivo</button>
 <p class="note">Corte de datos: 10 de diciembre de 2026. Usa ← y → o los botones para avanzar.</p>
 </section>
 <section class="slide" hidden aria-labelledby="s2">
@@ -77,16 +79,37 @@ progress{width:clamp(2rem,11vw,8rem);accent-color:var(--accent)}
 <div class="card"><strong class="num">132–239</strong>Jornadas-persona equivalentes</div>
 </div>
 <p>La carga combina alcance, costos, respaldo de mercado y coordinación. Conviene verla antes de comprometer la fecha de publicación.</p>
-<p class="note">Rango orientativo, no medición histórica ni plazo de ejecución. Jornadas de ocho horas.</p>
+<p class="note">Rango orientativo, no medición histórica ni plazo de ejecución. Jornadas de ocho horas.</p><p class="talk"><strong>Pasemos de los números a una decisión:</strong> ¿cómo detectamos un expediente que todavía no debería avanzar?</p>
 </section>
-<section class="slide" hidden aria-labelledby="s6">
-<p class="eyebrow">05 · Decisión propuesta</p><h2 id="s6" tabindex="-1">Validar el expediente antes de publicar</h2>
-<p>Probar con áreas requirentes, Compras, Finanzas y Jurídico un control común de necesidad, costos, requisitos, evidencias y responsables. Medir devoluciones y tiempos de revisión antes de escalar.</p>
-<p class="note">Fuentes: base GPL y matrices de expedientes, concurrencia y tiempos; informe de sustento, 10/12/2026. <a href="diagnostico.html">Consultar diagnóstico original y fuentes</a> · <a href="plataforma.html#piloto-gad">Ver el piloto GAD</a>.</p>
+<section class="slide" hidden aria-labelledby="s6" data-live>
+<p class="eyebrow">05 · Prueba en vivo <span class="stage">Caso ficticio · 3 minutos</span></p><h2 id="s6" tabindex="-1">El expediente todavía no está listo</h2>
+<p>El municipio ficticio de Valle Claro necesita actualizar su PDOT. El presupuesto referencial es de <strong>USD 17.800</strong> sin IVA. El respaldo de Finanzas no alcanza.</p>
+<div class="handoff"><p class="talk"><strong>Pregunta al público:</strong> «¿Qué debería hacer el sistema antes de dejar avanzar este expediente?»</p></div>
+<div class="actions"><button id="open-demo" class="primary" type="button">Abrir demo en esta diapositiva</button><button id="skip-demo" type="button">Continuar sin abrir la demo</button></div>
+<input id="demo-file" type="file" accept=".html,text/html" hidden>
+<p id="demo-status" class="note" role="status">Selecciona el archivo local ABRIR-DEMO-DOCUMENTAL-GAD.html. Se abre aquí sin subirlo a Internet.</p>
+<p class="note">Si ya tienes la demo en otra ventana, cambia con Alt+Tab y vuelve a esta diapositiva para continuar.</p>
 </section>
+<section class="slide" hidden aria-labelledby="s7" data-after>
+<p class="eyebrow">06 · Lo que acabamos de poner a prueba</p><h2 id="s7" tabindex="-1">Detectar, corregir y dejar evidencia</h2>
+<div class="cards">
+<div class="card"><strong class="num">USD 1.800</strong>El sistema identifica el faltante y bloquea la generación en este caso.</div>
+<div class="card"><strong class="num">3 borradores</strong>Con el respaldo corregido, genera documentos que citan sus insumos, como FIN-01.</div>
+<div class="card"><strong class="num">1 revisión</strong>El equipo contrasta las fuentes, corrige y deja constancia antes de avanzar.</div>
+</div>
+<p class="talk"><strong>El sistema prepara el expediente y muestra de dónde salen los datos. La decisión sigue siendo del GAD.</strong></p>
+<p class="note">Resultado de un caso ficticio. No demuestra ahorro real, cumplimiento legal ni integración con el SOCE.</p>
+</section>
+<section class="slide" hidden aria-labelledby="s8">
+<p class="eyebrow">07 · Decisión propuesta al GPL</p><h2 id="s8" tabindex="-1">Probar primero en la fase preparatoria</h2>
+<p>Empezar con un tipo de expediente y acordar quién revisa qué entre el área requirente, Compras, Finanzas y Jurídico. Comparar el piloto con una línea base antes de escalar:</p>
+<ul class="metrics"><li>Expedientes que pasan la primera revisión sin devolución.</li><li>Tiempo desde la recepción del expediente hasta la revisión completa.</li><li>Observaciones detectadas y resueltas antes de publicar.</li></ul>
+<p class="note">Fuentes: base GPL y matrices de expedientes, concurrencia y tiempos; informe de sustento, 10/12/2026. <a href="diagnostico.html">Consultar diagnóstico original y fuentes</a> · <a href="plataforma.html#piloto-gad">Conocer el piloto GAD</a>.</p>
+</section>
+<dialog id="live-demo" aria-label="Prueba en vivo del expediente ficticio"><div class="demo-shell"><div class="demo-bar"><p>PRUEBA EN VIVO · ARCHIVO LOCAL · VALLE CLARO (FICTICIO)</p><button id="back-to-slides" type="button">Volver y continuar →</button></div><iframe title="Demo documental del GAD" id="demo-frame" sandbox="allow-scripts allow-downloads"></iframe></div></dialog>
 <nav aria-label="Controles de diapositivas">
 <button id="prev" type="button" disabled>Anterior</button>
-<progress id="progress" aria-label="Progreso de la presentación" max="6" value="1"></progress><span id="counter" aria-live="polite">1 / 6</span>
+<progress id="progress" aria-label="Progreso de la presentación" max="8" value="1"></progress><span id="counter" aria-live="polite">1 / 8</span>
 <button id="next" type="button" class="primary">Comenzar</button>
 </nav>
 </main>
@@ -94,6 +117,32 @@ progress{width:clamp(2rem,11vw,8rem);accent-color:var(--accent)}
 "use strict";
 const slides=[...document.querySelectorAll(".slide")], prev=document.getElementById("prev"), next=document.getElementById("next"), counter=document.getElementById("counter"), progress=document.getElementById("progress");
 let current=0;
+const liveIndex=slides.findIndex(slide=>slide.hasAttribute("data-live"));
+const afterIndex=slides.findIndex(slide=>slide.hasAttribute("data-after"));
+const demo=document.getElementById("live-demo"), picker=document.getElementById("demo-file"), frame=document.getElementById("demo-frame"), status=document.getElementById("demo-status"), openDemo=document.getElementById("open-demo");
+const expectedDemoHash="79879e00a77f5185c60388b2f4a553bf3872cdb1a61313b2da1e908cf2ff234c";
+document.getElementById("jump-demo").onclick=()=>show(liveIndex);
+document.getElementById("skip-demo").onclick=()=>show(afterIndex);
+document.getElementById("back-to-slides").onclick=()=>{demo.close();show(afterIndex);};
+openDemo.onclick=()=>picker.click();
+demo.addEventListener("close",()=>{frame.removeAttribute("srcdoc"); if(current===liveIndex)openDemo.focus();});
+picker.addEventListener("change",async()=>{
+ const file=picker.files[0];picker.value="";
+ if(!file)return;
+ openDemo.disabled=true;
+ try{
+  if(file.name!=="ABRIR-DEMO-DOCUMENTAL-GAD.html"||file.size>100000)throw new Error("archivo distinto");
+  const bytes=await file.arrayBuffer(), sum=await crypto.subtle.digest("SHA-256",bytes);
+  const hex=Array.from(new Uint8Array(sum),v=>v.toString(16).padStart(2,"0")).join("");
+  if(hex!==expectedDemoHash)throw new Error("versión distinta");
+  if(current!==liveIndex)return;
+  frame.srcdoc=new TextDecoder().decode(bytes);
+  demo.showModal();
+  status.textContent="Demo cargada desde tu equipo, sin subir el archivo a Internet.";
+ }catch{
+  status.textContent="No se pudo verificar esta copia. Abre la demo directamente desde su carpeta y cambia de ventana con Alt+Tab.";
+ }finally{openDemo.disabled=false;}
+});
 function show(index){
  if(index<0||index>=slides.length||index===current)return;
  slides[current].hidden=true; current=index; slides[current].hidden=false;
@@ -105,7 +154,7 @@ function show(index){
 prev.addEventListener("click",()=>show(current-1));
 next.addEventListener("click",()=>show(current+1));
 document.addEventListener("keydown",event=>{
- if(event.altKey||event.ctrlKey||event.metaKey||event.defaultPrevented)return;
+ if(demo.open||event.altKey||event.ctrlKey||event.metaKey||event.defaultPrevented)return;
  if(event.key===" "&&event.target.closest("a,button,input,textarea,select"))return;
  const target={"ArrowLeft":current-1,"PageUp":current-1,"ArrowRight":current+1,"PageDown":current+1," ":current+1,"Home":0,"End":slides.length-1}[event.key];
  if(target!==undefined){event.preventDefault();show(target);}
